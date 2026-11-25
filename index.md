@@ -2,7 +2,7 @@
 
 # **OFFICIAL FAQ FOR FROSTHAVEN**
 
-*Last Updated 2026-11-17*
+*Last Updated 2026-11-25*
 
 **For information about this FAQ, see <a href="#page_0">Section 0</a>**
 
@@ -1353,6 +1353,7 @@ Generally, scenarios are played in Campaign Mode. Casual Mode is primarily for r
 
 <p><b>Coiled Limbs - Leaper summon (1) - If the Leaper cannot reach its focus, will it attack another enemy it ends its movement adjacent to?</b> No. Absent specific rules on an ability card, there's no general provisions for monsters to attack enemies other than their focus.</p>
 <p><b>How is the furthest enemy determined?</b> It is determined first by longest movement distance to a valid attack hex, and then by longest range distance. Afterwards, the initiative tiebreaker is as usual. It will move towards its focus like any other monster with a Jump movement would.</p>
+<p><b>If I grant the Leaper a Move ability, will it Jump?</b> Only if it is granted a Move +X (ex: Remote Control, X bot), rather than a Move X (ex: Rapid Fire, 3 bot). Jump is only in the Leaper's Move stat, so will only work if the Leaper is using that Move stat. (Compare to the Repair Drone in Reconstructive Aid (top), where the wing symbol denoting Flight is outside the move stat. The Repair Drone will always fly for all movement, because it's an inherent part of the summon.)</p>
 
 <p><b>Aimed Assault (1, top) - If I am in this mode, am I making ranged attacks, or am I just adding range to melee attacks?</b> You're turning all your single-target melee attacks into single-target ranged attacks with a total range of 3. This means they can benefit from modes like Rapid Fire (3, top) if you're using Code Geminate (5, top).</p>
 
