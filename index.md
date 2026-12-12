@@ -956,7 +956,7 @@ Generally, scenarios are played in Campaign Mode. Casual Mode is primarily for r
 
 **Can I use items like Crude Spear for an attack like Combined Effort (1), which has a single red hex?** No. An attack with a red hex AoE pattern is not considered a "single target attack" for purposes of item use, no matter how many enemies you are targeting with it.
 
-**Can I use items like [136](https://github.com/any2cards/frosthaven/blob/master/images/items/frosthaven/129-167/fh-136-battle-axe.png) to change the pattern of an attack like Combined Effort (1), which has a single red hex?** No. A red hex AoE pattern is not considered a "single target attack" for purposes of item use, no matter how many enemies you are targeting with it. 
+**Can I use items like [136](https://github.com/any2cards/worldhaven/blob/master/images/items/frosthaven/129-137/fh-136-battle-axe.png) to change the pattern of an attack like Combined Effort (1), which has a single red hex?** No. A red hex AoE pattern is not considered a "single target attack" for purposes of item use, no matter how many enemies you are targeting with it. 
 
 **How does my Formation Attack mastery work?** You must attack at least three enemies in each of three different formation attack actions. The enemies do not need to be different, but the formation actions do. This Mastery is generally not possible until Level 3 at the earliest, though some items may enable it.
 
