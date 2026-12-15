@@ -1434,7 +1434,7 @@ Items are listed by their item number.
 
 **Item 005 Crude Boots - Can I use these to improve a Move ability I grant to my summon or another ally?** No. Granted abilities are performed by the ally you grant them to. This holds for all similar items.
 
-**Item 006 Flexible Slippers - Can I use these to "loot" an adjacent hex without loot tokens or treasure instead of my own hex that does?** Yes; Loot isn't a targeted ability, and end-of-turn looting isn't an ability at all.
+**Item 006 Flexible Slippers - Can I use these to "loot" an adjacent hex without loot tokens or treasure instead of my own hex that does?** Yes; while Loot abilities normally require a loot token in range, end-of-turn looting isn't targeted, and, in fact, isn't an ability at all.
 **If I still have Flexible Slippers available when I take a Long Rest, can I use them and immediately recover them to have them available after my rest?** No. End-of-turn looting happens after refreshing items.
 
 **Item 007 Crude Bow - How does this work with area of attack or multi-target abilities?** As an errata clarification, the Crude Bow cannot work on red hex Area of Effect attacks. It *can* work for an individual target of a Target X attack.
