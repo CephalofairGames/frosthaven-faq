@@ -1441,7 +1441,7 @@ Items are listed by their item number.
 
 **If I am Impaired or Stunned, will the condition expire before end-of-turn looting?** As long as you were impaired or stunned before your turn, it expires at ambiguous timing with end-of-turn looting. So, you can choose for the condition to expire first. 
 
-**Item 013** - <span class="hidden"><b>Dancing Slippers - How does this interact with Retaliate and conditions from the attack?</b> This move happens before Retaliate, but after any added conditions or forced movement from the attack. So, for example, if an attack would Immobilize you, you would not be able to use these in response.</span>
+**Item 013** - <span class="hidden"><b>Dancing Slippers - How does this interact with Retaliate and conditions from the attack?</b> This move happens before Retaliate, but after any added conditions or forced movement from the attack. So, for example, if an attack would Immobilize you, you would not be able to use these in response. <i>Note that this is a narrow ruling based on design intent, and generally abilities happen after the conclusion of an attack, including the retaliate step.</i></span>
 
 **Item 026** - <span class="hidden">**Truesight Lenses  - Do I need to use these before drawing a modifier?** Yes. These must be used before drawing a card.
 **What happens if I draw a negative modifier with added effects, like "-1 Add Time Token?"** The extra effects are kept but the attack modifier value changes from -1 to +0. In this example, it changes to a +0 Add Time Token.</span>
